@@ -70,6 +70,8 @@ function installGlobals({ permissionState, geolocation, localStorageState = {} }
     // navigator with mock permissions + geolocation. permissionState
     // === 'throw' triggers the catch-branch in getGeolocationPermissionState.
     const nav = {
+        // Onboarding screens are mobile-only.
+        userAgent: 'iPhone',
         permissions: {
             query: async () => {
                 if (permissionState === 'throw') throw new Error('policy');
