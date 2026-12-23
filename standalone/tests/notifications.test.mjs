@@ -91,8 +91,8 @@ test('maybeShowNotifications still only shows unseen items (existing behavior un
     const { maybeShowNotifications } = await import('../js/notifications.js');
 
     store.pageData.notifications = { items: [
-        { id: 1, question: 'Seen already', answer: 'A' },
-        { id: 2, question: 'Still unseen', answer: 'B' },
+        { id: 1, question: 'Seen already', answer: 'A', highlight: true },
+        { id: 2, question: 'Still unseen', answer: 'B', highlight: true },
     ] };
 
     maybeShowNotifications();
